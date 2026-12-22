@@ -14,7 +14,7 @@
     "description": "A full-stack web application for managing healthcare data including patient records, physician information, consultations, diagnoses, hospital locations, and insurance coverage.\n\nBuilt a RESTful API with FastAPI and MySQL, using Pydantic models for data validation across a relational database schema. The frontend integrates with the API via async JavaScript for full CRUD operations on all entities.",
     "tags": ["Python", "FastAPI", "MySQL", "JavaScript"],
     "image": null,
-    "github": "https://github.com/gabrielawynne/healthcare-database",
+    "github": "https://github.com/gabrielawynne/Healthcare-Database",
     "demo": null
   },
   {
@@ -23,7 +23,7 @@
     "description": "A pathfinding tool that solves the 8-puzzle problem using four search algorithms — BFS, UCS, Greedy, and A* — where each tile movement costs the value of the tile being moved.\n\nReads start and goal configurations from files, reconstructs the full solution path by tracking parent nodes, and outputs step-by-step move traces. Includes a weighted Manhattan distance heuristic for A* to minimize total move cost.",
     "tags": ["Python", "A*", "BFS", "Algorithms"],
     "image": null,
-    "github": "https://github.com/gabrielawynne/ai-puzzle-solver",
+    "github": "https://github.com/gabrielawynne/AI-Puzzle-Solver",
     "demo": null
   },
   {
@@ -32,7 +32,7 @@
     "description": "A command-line implementation of Red-Blue Nim featuring an AI opponent powered by minimax search with alpha-beta pruning.\n\nSupports both standard and misère rule variants with configurable search depth. Includes human-vs-computer gameplay, move validation, and a scoring system based on remaining pile values.",
     "tags": ["Python", "Minimax", "Alpha-Beta Pruning", "AI"],
     "image": null,
-    "github": "https://github.com/gabrielawynne/red-blue-nim",
+    "github": "https://github.com/gabrielawynne/Red-Blue-Nim",
     "demo": null
   },
   {
@@ -41,7 +41,7 @@
     "description": "A Unix-like command-line shell written in C, built from scratch to handle input parsing, process creation, and execution.\n\nImplements command history tracking for up to 50 entries, signal handling, and process management via fork/exec. Designed to mirror core behaviors of standard shells like bash.",
     "tags": ["C", "Unix", "Systems Programming"],
     "image": null,
-    "github": "https://github.com/gabrielawynne/unix-shell",
+    "github": "https://github.com/gabrielawynne/Unix-Shell",
     "demo": null
   },
   {
@@ -50,7 +50,7 @@
     "description": "A C implementation of a binary search tree with dynamic memory management, supporting insertion, search, deletion, and node selection.\n\nIncludes recursive helper functions for tree traversal, bounds validation, and proper memory cleanup. Built with a focus on correctness and edge-case handling across all core BST operations.",
     "tags": ["C", "Data Structures", "Algorithms"],
     "image": null,
-    "github": "https://github.com/gabrielawynne/binary-search-tree",
+    "github": "https://github.com/gabrielawynne/Binary-Search-Tree",
     "demo": null
   },
   {
@@ -59,7 +59,7 @@
     "description": "A lightweight HTTP web server written in Java that listens on TCP port 8080 and handles incoming GET requests.\n\nUses ServerSocket for connection management and implements request parsing and file retrieval to demonstrate core HTTP protocol mechanics and network programming fundamentals.",
     "tags": ["Java", "HTTP", "Networking"],
     "image": null,
-    "github": "https://github.com/gabrielawynne/http-web-server",
+    "github": "https://github.com/gabrielawynne/HTTP-Web-Server",
     "demo": null
   }
 ]
